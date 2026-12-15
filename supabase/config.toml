@@ -1,0 +1,4 @@
+project_id = "zmvgonpzhzwqwfisyqal"
+
+[functions.analyze-frame]
+verify_jwt = false
